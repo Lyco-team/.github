@@ -12,7 +12,7 @@ We build fast, verifiable, MIT/Apache-2.0 developer tools, AI infrastructure, an
 | Repository | Stack | Highlights |
 | :--- | :---: | :--- |
 | [**`lilyco`**](https://github.com/lyco-team/lilyco) | Rust / Python | Derive **CLI / TUI / Web / MCP** from a single struct — AI-callable by default across Windows, Linux, and Android. |
-| [**`lilyco-safe`**](https://github.com/lyco-team/lilyco-safe) | Rust + React 19 | **100% MIT** zero-trust Rust AI API gateway (`lilyco-relay`) with dual-wallet ledger isolation, risk control, and OpenAI / Anthropic / Gemini / OpenRouter parity. |
+| [**`lilyco-relay`**](https://github.com/Lyco-team/lilyco-relay) | Rust + React 19 | **100% MIT** zero-trust Rust AI API gateway with dual-wallet ledger isolation, risk control, and OpenAI / Anthropic / Gemini / OpenRouter parity. |
 | [**`lilyco-crypto`**](https://github.com/lyco-team/lilyco-crypto) | Rust (`no_std`) | Zero-dependency `no_std` cryptographic primitives (SHA-256, HMAC, constant-time compare, keygen) for bare-metal & WASM. |
 | [**`lilyco-dylib`**](https://github.com/lyco-team/lilyco-dylib) | Rust / Shell | Shared Rust debug `.so` + `mold` + zstd build cache for 2–5s incremental builds. |
 | [**`ui-spec`**](https://github.com/lyco-team/ui-spec) | CSS / Spec | Lint-enforceable `DESIGN.md` design system specification. |
