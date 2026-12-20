@@ -23,6 +23,7 @@
 | [**`lyco-skill`**](https://github.com/Lyco-team/lyco-skill) | Pre-coding feasibility & build-vs-buy scouting skill for AI coding agents — stop reinventing 80% of wheels. |
 | [**`lyco_dev`**](https://github.com/Lyco-team/lyco_dev) | Production Rust & full-stack engineering standard: Rule of 4, zero-trust typed APIs, TOML config/i18n, and modular deployment. |
 | [**`mpkg-registry`**](https://github.com/Lyco-team/mpkg-registry) | Content-addressed memory package registry — learn once, reuse across all AI agents. |
+| [**`awesome-rust`**](https://github.com/Lyco-team/awesome-rust) | Data-driven curated Rust crate catalog audited against `crates.io` 90-day downloads, licenses, platform matrices & real-world pitfalls. |
 
 ### 3. AI-Native Apps & Bridges
 | Repository | Stack | Highlights |
