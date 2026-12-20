@@ -24,6 +24,7 @@
 | [**`lyco_dev`**](https://github.com/Lyco-team/lyco_dev) | Production Rust & full-stack engineering standard: Rule of 4, zero-trust typed APIs, TOML config/i18n, and modular deployment. |
 | [**`mpkg-registry`**](https://github.com/Lyco-team/mpkg-registry) | Content-addressed memory package registry — learn once, reuse across all AI agents. |
 | [**`awesome-rust`**](https://github.com/Lyco-team/awesome-rust) | Data-driven curated Rust crate catalog audited against `crates.io` 90-day downloads, licenses, platform matrices & real-world pitfalls. |
+| [**`lilyco-intel`**](https://github.com/Lyco-team/lilyco-intel) | AI-native high-value intelligence & multi-source search engine (`crates.io` / GitHub / npm / Markdown → `lilyco-search` + 6-signal value ranking + MCP stdio). |
 
 ### 3. AI-Native Apps & Bridges
 | Repository | Stack | Highlights |
