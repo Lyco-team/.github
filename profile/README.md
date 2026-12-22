@@ -1,5 +1,12 @@
 # LYCO Team (`Lyco-team`)
 
+从deepseek R1, opus 4.6,GPT 6.3 astra!
+让改变不只是代码，
+让世界科技进化，
+让空闲的时间回到人类手上，
+让人不再为了吃饭奔波，让人不再从事艰苦，枯燥的工作。
+这次拥有AI力量的，不是属于任何一个私有的个人，
+我们鼓励token投入到更加富有效益和未来的地方！
 **Pure-Rust · AI-Native · Zero-Trust Open Source Engineering**
 
 > **Token 2 Anything** — Build AI-native software and bring existing apps & games into the AI era, where **one schema drives CLI, TUI, OpenAPI 3.1 / OpenUI, and MCP**.
